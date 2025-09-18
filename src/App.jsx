@@ -1,0 +1,12 @@
+import React from 'react'
+import Sidebar from "./components/sidebar"
+import Main from "./components/main"
+
+export default function App() {
+  return (
+    <div className='container'>
+     <Sidebar/>
+     <Main/>
+    </div>
+  )
+}

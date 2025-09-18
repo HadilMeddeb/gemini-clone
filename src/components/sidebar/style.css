@@ -1,0 +1,56 @@
+.sidebar {
+  background-color: rgb(230, 230, 230);
+  width: 200px;
+  height: 100vh;
+  flex: 0 0 10%;
+}
+
+.img-icon {
+  width: 30px;
+}
+
+.menu {
+  display: flex;
+  padding: 10px;
+  justify-content: space-between;
+  .img-icon {
+    width: 25px;
+  }
+}
+.new-chat {
+  display: inline-flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+  padding: 5px 20px;
+  border-radius: 20px;
+  background-color: rgb(214, 211, 211);
+  span {
+    font-weight: bold;
+    color: rgb(122, 119, 119);
+  }
+  .img-icon {
+    width: 20px;
+  }
+}
+
+.recent {
+  padding: 5px;
+  .recent-list {
+    padding-left: 10px;
+    .recent-chat-item {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: 780px) {
+  .sidebar {
+    flex: 0 0 100%; /* also full width (stacked below main) */
+    height: auto;
+    display: none;
+  }
+}
